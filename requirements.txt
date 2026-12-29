@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]>=2.0
+asyncpg
+pydantic>=2.0
+pydantic-settings
+python-dotenv
+alembic
+PyJWT[crypto]
+pwdlib[argon2]
+email-validator
+python-multipart
+pytest
+pytest-asyncio
+httpx
+asgi-lifespan
